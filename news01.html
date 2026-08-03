@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>みんなのクリニック｜お知らせ01</title>
+    <meta name="description" content="みんなのクリニックは、地域の皆さまが安心して通える内科クリニックです。一般内科、生活習慣病、予防接種、健康診断などに対応しています。">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="header-inner">
+
+            <a href="index.html" class="header-logo">
+
+                <img src="img/logo.png" alt="">
+
+                <span class="logo-text">みんなのクリニック</span>
+            </a>
+
+            <nav class="header-nav" aria-label="メインナビゲーション">
+                <ul class="header-nav-list">
+                    <li><a href="index.html#about">当院について</a></li>
+                    <li><a href="index.html#service">診療案内</a></li>
+                    <li><a href="index.html#feature">特徴</a></li>
+                    <li><a href="index.html#news">お知らせ</a></li>
+                    <li><a href="index.html#faq">よくある質問</a></li>
+                    <li><a href="index#contact">お問い合わせ</a></li>
+
+                </ul>
+            </nav>
+
+            <a href="tel:0312345678" class="header-contact">
+                <span>お問い合わせ</span>
+                <strong>03-1234-5678</strong>
+            </a>
+
+            <button class="hamburger" type="button" aria-label="メニューを開く" aria-controls="drawer" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div class="drawer" id="drawer">
+            <nav class="drawer-nav" aria-label="スマートフォン用ナビゲーション">
+                <ul>
+                    <li><a href="index.html#about">当院について</a></li>
+                    <li><a href="index.html#service">診療案内</a></li>
+                    <li><a href="index.html#feature">特徴</a></li>
+                    <li><a href="index.html#news">お知らせ</a></li>
+                    <li><a href="index.html#faq">よくある質問</a></li>
+                    <li><a href="index.html#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:0312345678" class="drawer-tel">
+                <span>お電話でのお問い合わせ</span>
+                <strong>03-1234-5678</strong>
+            </a>
+        </div>
+    </header>
+
+    <main class="news-detail">
+
+        <!-- お知らせ本文 -->
+        <section class="news-detail-content section">
+            <div class="news-detail-content__inner">
+                <article class="news-article">
+                    <header class="news-article__header">
+                        <div class="news-article__meta">
+                            <time datetime="2025-02-15">
+                                2025.02.15
+                            </time>
+
+                            <span class="news-article__category news-article__category--green">
+                                診療案内
+                            </span>
+                        </div>
+
+                        <h2 class="news-article__title">
+                            健康診断のご予約について
+                        </h2>
+                    </header>
+
+                    <div class="news-article__body js-stagger">
+                        <p>
+                            当院では、一般健康診断および各種検査のご予約を受け付けております。
+                        </p>
+
+                        <p>
+                            健康診断は事前予約制となっておりますので、
+                            ご希望の方はお電話または受付にてお申し込みください。
+                        </p>
+
+                        <div class="news-article__notice">
+                            <p class="news-article__notice-title">
+                                ご予約方法
+                            </p>
+
+                            <p class="news-article__notice-date">
+                                お電話または当院受付
+
+                            </p>
+                        </div>
+
+                        <p>
+                            健康診断の内容によって、検査前の食事制限などが必要になる場合がございます。
+                        </p>
+
+                        <p>
+                            ご予約時に検査内容と当日の注意事項をご案内いたしますので、
+                            ご不明な点はお気軽にお問い合わせください。
+                        </p>
+
+
+                    </div>
+                </article>
+
+                 <!-- 前後の記事 -->
+                <nav class="news-detail-nav" aria-label="お知らせ記事の移動">
+                    <a href="news02.html" class="news-detail-nav__item news-detail-nav__item--prev">
+                        <span class="news-detail-nav__label">
+                            ← 前の記事
+                        </span>
+
+                        <span class="news-detail-nav__title">
+                            ホームページをリニューアルしました
+                        </span>
+                    </a>
+
+                    <a href="news.html" class="news-detail-nav__back">
+                        <span>お知らせ一覧へ戻る</span>
+                    </a>
+
+                    <div class="news-detail-nav__empty" aria-hidden="true"></div>
+                </nav>
+            </div>
+        </section>
+
+        <!-- アクセス・フッター上部 -->
+        <section id="access" class="access">
+            <div class="inner access-grid">
+
+                <div class="access-clinic">
+
+                    <a href="index.html" class="footer-logo">
+
+                        <img src="img/logo.png" alt="">
+
+                        <span class="logo-text">みんなのクリニック</span>
+                    </a>
+
+                    <address>
+                        〒123-4567<br>
+                        東京都〇〇区〇〇1-2-3
+                    </address>
+                </div>
+
+                <div class="access-time">
+                    <h2>診療時間</h2>
+
+
+                    <div class="schedule-card">
+
+                        <div class="schedule-table-wrap">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>月</th>
+                                        <th>火</th>
+                                        <th>水</th>
+                                        <th>木</th>
+                                        <th>金</th>
+                                        <th>土</th>
+                                        <th>日・祝</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr>
+                                        <th>9:00〜12:00</th>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>／</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>15:00〜18:00</th>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>／</td>
+                                        <td>●</td>
+                                        <td>／</td>
+                                        <td>／</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p>
+                            休診日：木曜午後・土曜午後・日曜・祝日<br>
+                            ※受付は診療終了時間の30分前までです。
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="access-contact">
+                    <p class="access-tel">
+                        <span aria-hidden="true">☎</span>
+                        03-1234-5678
+                    </p>
+
+                    <div class="access-btn">
+
+                        <a href="index.html#contact" class="button button-green">
+                            <p>WEB予約はこちら</p>
+                            <img src="img/calendar-days-solid-full.svg" alt="calendar" class="padding-left">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="inner footer-inner">
+
+            <nav class="footer-nav" aria-label="フッターナビゲーション">
+                <ul>
+                    <li><a href="index.html">ホーム</a></li>
+                    <li><a href="index.html#about">当院について</a></li>
+                    <li><a href="index.html#service">診療案内</a></li>
+                    <li><a href="index.html#news">お知らせ</a></li>
+                    <li><a href="index.html#faq">よくある質問</a></li>
+                    <li><a href="index.html">プライバシーポリシー</a></li>
+                </ul>
+            </nav>
+
+            <p class="copyright">
+                <small>&copy; みんなのクリニック All rights reserved.</small>
+            </p>
+
+        </div>
+
+        <a href="#" class="page-top" aria-label="ページ上部へ戻る">
+            <span>▲</span>
+            <small>PAGE TOP</small>
+        </a>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

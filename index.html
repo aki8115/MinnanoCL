@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>みんなのクリニック｜地域のかかりつけ内科</title>
+    <meta name="description" content="みんなのクリニックは、地域の皆さまが安心して通える内科クリニックです。一般内科、生活習慣病、予防接種、健康診断などに対応しています。">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="header-inner">
+
+            <a href="#" class="header-logo">
+
+                <img src="img/logo.png" alt="">
+
+                <span class="logo-text">みんなのクリニック</span>
+            </a>
+
+            <nav class="header-nav" aria-label="メインナビゲーション">
+                <ul class="header-nav-list">
+                    <li><a href="#about">当院について</a></li>
+                    <li><a href="#service">診療案内</a></li>
+                    <li><a href="#feature">特徴</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#faq">よくある質問</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:0312345678" class="header-contact">
+                <span>お問い合わせ</span>
+                <strong>03-1234-5678</strong>
+            </a>
+
+            <button class="hamburger" type="button" aria-label="メニューを開く" aria-controls="drawer" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div class="drawer" id="drawer">
+            <nav class="drawer-nav" aria-label="スマートフォン用ナビゲーション">
+                <ul>
+                    <li><a href="#about">当院について</a></li>
+                    <li><a href="#service">診療案内</a></li>
+                    <li><a href="#feature">特徴</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#faq">よくある質問</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:0312345678" class="drawer-tel">
+                <span>お電話でのお問い合わせ</span>
+                <strong>03-1234-5678</strong>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ファーストビュー -->
+        <section class="hero">
+            <div class="hero-inner">
+
+                <div class="hero-content js-hero-item">
+                    <p class="hero-label">地域の皆さまに寄り添う内科クリニック</p>
+
+                    <h1 class="hero-title">
+                        みんなの健康を、<br>
+                        やさしく支える<br>
+                        かかりつけ医でありたい。
+                    </h1>
+
+                    <p class="hero-description">
+                        地域の皆さまが安心して通えるクリニックを目指しています。<br>
+                        体調に関する小さなお悩みも、お気軽にご相談ください。
+                    </p>
+
+                    <div class="hero-buttons js-hero-item">
+                        <a href="#access" class="button button-pink">
+                            <p>診療時間・アクセス</p>
+                            <img src="img/pin-solid-full.svg" alt="pin">
+                        </a>
+
+                        <a href="#contact" class="button button-green">
+                            <p>WEB予約はこちら</p>
+                            <img src="img/calendar-days-solid-full.svg" alt="calendar" class="padding-left">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="schedule-card js-hero-item">
+                    <h2 class="schedule-title">診療時間</h2>
+
+                    <div class="schedule-table-wrap">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>時間</th>
+                                    <th>月</th>
+                                    <th>火</th>
+                                    <th>水</th>
+                                    <th>木</th>
+                                    <th>金</th>
+                                    <th>土</th>
+                                    <th>日・祝</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <th>9:00〜12:00</th>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>／</td>
+                                </tr>
+
+                                <tr>
+                                    <th>15:00〜18:00</th>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>●</td>
+                                    <td>／</td>
+                                    <td>●</td>
+                                    <td>／</td>
+                                    <td>／</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="scroll-guide">← 横にスクロールできます →</p>
+
+                    <p class="schedule-note">
+                        休診日：木曜午後・土曜午後・日曜・祝日<br>
+                        ※受付は診療終了時間の30分前までです。
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- お知らせ -->
+        <section id="news" class="news section">
+            <div class="inner">
+
+                <div class="section-heading js-fade-up">
+
+                    <div class="section-heading-left">
+                        <img src="img/logo.png" alt="" class="section-icon">
+                        <div class="section-common">
+                            <p class="section-subtitle">NEWS</p>
+                            <h2 class="section-title">お知らせ</h2>
+                        </div>
+
+                    </div>
+
+                    <a href="news.html" class="more-link">
+                        一覧はこちら
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+
+                <div class="news-list js-stagger">
+
+                    <a href="news06.html" class="news-item">
+                        <time datetime="2025-05-01" class="news-date">
+                            2025.05.01
+                        </time>
+
+                        <p class="news-title">
+                            夏季休診のお知らせ
+                        </p>
+
+                        <span class="news-category news-category-pink">
+                            お知らせ
+                        </span>
+                    </a>
+
+                    <a href="news05.html" class="news-item">
+                        <time datetime="2025-04-15" class="news-date">
+                            2025.04.15
+                        </time>
+
+                        <p class="news-title">
+                            6月の担当医表を更新しました
+                        </p>
+
+                        <span class="news-category news-category-green">
+                            診療案内
+                        </span>
+                    </a>
+
+                    <a href="news04.html" class="news-item">
+                        <time datetime="2025-04-01" class="news-date">
+                            2025.04.01
+                        </time>
+
+                        <p class="news-title">
+                            ゴールデンウィークの診療について
+                        </p>
+
+                        <span class="news-category news-category-pink">
+                            お知らせ
+                        </span>
+                    </a>
+
+                </div>
+
+
+
+            </div>
+        </section>
+
+        <!-- 当院について -->
+        <section id="about" class="about section">
+            <div class="inner about-inner">
+
+                <div class="about-image js-slide-left">
+                    <img src="img/about-img.png" alt="明るく清潔感のあるみんなのクリニックの院内">
+                </div>
+
+                <div class="about-content js-slide-right">
+                    <div class="section-heading">
+                        <div class="mg-bottom">
+                            <img src="img/logo.png" alt="" class="section-icon">
+                            <div class="section-common">
+                                <p class="section-subtitle">ABOUT</p>
+                                <h2 class="section-title">安心して相談できる地域のかかりつけ医</h2>
+                            </div>
+                        </div>
+
+                    </div>
+                    <p>
+                        みんなのクリニックでは、患者さま一人ひとりのお話を丁寧に伺い、
+                        分かりやすい説明と、身体への負担を考えた診療を心がけています。
+                    </p>
+
+                    <p>
+                        風邪や発熱などの身近な症状から、生活習慣病の管理、
+                        予防接種や健康診断まで幅広く対応しています。
+                    </p>
+
+                    <a href="about.html" class="text-link">
+                        当院について詳しく見る
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 診療案内 -->
+        <section id="service" class="service section">
+            <div class="inner">
+
+                <div class="section-heading mg-bottom js-fade-up">
+                    <div class="section-heading-left">
+                        <img src="img/logo.png" alt="" class="section-icon">
+                        <div class="section-common">
+                            <p class="section-subtitle">SERVICE</p>
+                            <h2 class="section-title">診療案内</h2>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="section-lead js-fade-up">
+                    幅広い症状に対応する、地域のかかりつけ医です。
+                </p>
+
+                <div class="service-grid js-stagger">
+
+                    <article class="service-card">
+                        <div class="service-icon">
+
+                            <img src="img/servise01.png" alt="servise01">
+                        </div>
+                        <h3>一般内科</h3>
+                        <p>
+                            風邪、発熱、頭痛、腹痛など、<br>
+                            日常的な体調不良に対応します。
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+
+                            <img src="img/servise02.png" alt="servise02">
+                        </div>
+
+                        <h3>生活習慣病</h3>
+                        <p>
+                            高血圧、糖尿病、脂質異常症など<br>
+                            の予防・治療を行います。
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+
+                            <img src="img/servise03.png" alt="servise03">
+                        </div>
+
+                        <h3>予防接種・健診</h3>
+                        <p>
+                            各種予防接種や健康診断を<br>
+                            実施しています。
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+
+                            <img src="img/servise04.png" alt="servise04">
+                        </div>
+
+                        <h3>健康相談</h3>
+                        <p>
+                            健康に関するご相談を<br>
+                            お気軽にお寄せください。
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 特徴 -->
+        <section id="feature" class="feature section">
+
+
+            <div class="inner">
+
+                <div class="section-heading js-fade-up">
+                    <div class="section-heading-left">
+                        <img src="img/logo.png" alt="" class="section-icon">
+                        <div class="section-common">
+                            <p class="section-subtitle">FEATURE</p>
+                            <h2 class="section-title">当院の特徴</h2>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="feature-grid js-stagger">
+
+                    <article class="feature-item">
+                        <div class="feature-number">01</div>
+                        <img src="img/feature01.png" alt="feature01">
+                        <h3>通いやすい立地</h3>
+                        <p>
+                            駅から徒歩5分。駐車場も完備。<br>
+                            通いやすい環境です。
+                        </p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-number">02</div>
+                        <img src="img/feature02.png" alt="feature02">
+                        <h3>丁寧でわかりやすい診療</h3>
+                        <p>
+                            お一人おひとりの話をしっかり<br>
+                            伺い、丁寧に説明します。
+                        </p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-number">03</div>
+                        <img src="img/feature03.png" alt="feature03">
+
+                        <h3>WEB予約で待ち時間を短縮</h3>
+                        <p>
+                            スマートフォンやパソコンから<br>簡単に予約可能。
+
+                        </p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-number">04</div>
+                        <img src="img/feature04.png" alt="feature04">
+                        <h3>ご家族みんなで通える</h3>
+                        <p>
+                            小さなお子さまからご高齢の方まで、<br>
+                            安心して通えます。
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- よくある質問 -->
+        <section id="faq" class="faq section">
+            <div class="inner">
+
+                <div class="section-heading js-fade-up">
+                    <div class="section-heading-left">
+                        <img src="img/logo.png" alt="" class="section-icon">
+                        <div class="section-common">
+
+                            <p class="section-subtitle">FAQ</p>
+                            <h2 class="section-title">よくあるご質問</h2>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="faq-list">
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span class="faq-label">Q</span>
+                            <span class="faq-question-text">予約は必要ですか？</span>
+                            <span class="faq-toggle" aria-hidden="true"></span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <span class="faq-label faq-label-answer">A</span>
+                                <p>
+                                    予約なしでも受診いただけますが、混雑状況によってはお待ちいただく場合があります。
+                                    事前のお問い合わせをおすすめします。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span class="faq-label">Q</span>
+                            <span class="faq-question-text">
+                                初めて受診する際に必要なものはありますか？
+                            </span>
+                            <span class="faq-toggle" aria-hidden="true"></span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <span class="faq-label faq-label-answer">A</span>
+                                <p>
+                                    マイナンバーカードまたは資格確認書、お薬手帳をお持ちください。
+                                    紹介状や検査結果をお持ちの場合は、あわせてご持参ください。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span class="faq-label">Q</span>
+                            <span class="faq-question-text">
+                                発熱がある場合、どうすればよいですか？
+                            </span>
+                            <span class="faq-toggle" aria-hidden="true"></span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <span class="faq-label faq-label-answer">A</span>
+                                <p>
+                                    発熱や感染症の疑いがある場合は、ご来院前にお電話でご連絡ください。
+                                    来院時間や受付方法をご案内します。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span class="faq-label">Q</span>
+                            <span class="faq-question-text">駐車場はありますか？</span>
+                            <span class="faq-toggle" aria-hidden="true"></span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <span class="faq-label faq-label-answer">A</span>
+                                <p>
+                                    クリニック前に専用駐車場を5台分ご用意しています。
+                                    満車の場合は近隣の提携駐車場をご案内します。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- お問い合わせ -->
+        <section id="contact" class="contact section">
+            <div class="inner contact-inner">
+
+                <!-- 見出し -->
+                <div class="contact-heading js-slide-right">
+                    <div class="section-heading-left">
+                        <img src="img/logo.png" alt="" class="section-icon">
+
+                        <div class="section-common">
+                            <p class="section-subtitle">CONTACT</p>
+                            <h2 class="section-title">お問い合わせ</h2>
+                        </div>
+                    </div>
+
+                    <p class="section-lead mg-topleft">
+                        診療のご相談やご質問など、お気軽にご連絡ください。
+                    </p>
+                </div>
+
+                <!-- 左側の写真 -->
+                <div class="contact-visual js-slide-left">
+                    <img src="img/contact-staff.png" alt="笑顔で対応するクリニックスタッフ">
+                </div>
+
+                <!-- 右側のフォーム -->
+                <form class="contact-form js-slide-right" id="contactForm">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">
+                                お名前
+                                <span class="required">必須</span>
+                            </label>
+
+                            <input type="text" id="name" name="name" placeholder="例）山田 太郎" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tel">
+                                電話番号
+                                <span class="optional">任意</span>
+                            </label>
+
+                            <input type="tel" id="tel" name="tel" placeholder="例）090-1234-5678">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">
+                            メールアドレス
+                            <span class="required">必須</span>
+                        </label>
+
+                        <input type="email" id="email" name="email" placeholder="例）example@mail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">
+                            お問い合わせ内容
+                            <span class="required">必須</span>
+                        </label>
+
+                        <textarea id="message" name="message" rows="5" placeholder="ご相談内容をご入力ください" required></textarea>
+                    </div>
+
+                    <label class="privacy-check">
+                        <input type="checkbox" id="privacy" required>
+
+                        <span>
+                            <a href="#">プライバシーポリシー</a>に同意する
+                        </span>
+                    </label>
+
+                    <button type="submit" class="submit-button">
+                        <span>送信する</span>
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                    <p class="form-message" id="formMessage" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+
+        <!-- アクセス・フッター上部 -->
+        <section id="access" class="access">
+            <div class="inner access-grid">
+
+                <div class="access-clinic">
+
+                    <a href="#" class="footer-logo">
+
+                        <img src="img/logo.png" alt="">
+
+                        <span class="logo-text">みんなのクリニック</span>
+                    </a>
+
+                    <address>
+                        〒123-4567<br>
+                        東京都〇〇区〇〇1-2-3
+                    </address>
+                </div>
+
+                <div class="access-time">
+                    <h2>診療時間</h2>
+
+
+                    <div class="schedule-card">
+
+                        <div class="schedule-table-wrap">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>月</th>
+                                        <th>火</th>
+                                        <th>水</th>
+                                        <th>木</th>
+                                        <th>金</th>
+                                        <th>土</th>
+                                        <th>日・祝</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr>
+                                        <th>9:00〜12:00</th>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>／</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>15:00〜18:00</th>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>●</td>
+                                        <td>／</td>
+                                        <td>●</td>
+                                        <td>／</td>
+                                        <td>／</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p>
+                            休診日：木曜午後・土曜午後・日曜・祝日<br>
+                            ※受付は診療終了時間の30分前までです。
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="access-contact">
+                    <p class="access-tel">
+                        <span aria-hidden="true">☎</span>
+                        03-1234-5678
+                    </p>
+
+                    <div class="access-btn">
+
+                        <a href="#contact" class="button button-green">
+                            <p>WEB予約はこちら</p>
+                            <img src="img/calendar-days-solid-full.svg" alt="calendar" class="padding-left">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="inner footer-inner">
+
+            <nav class="footer-nav" aria-label="フッターナビゲーション">
+                <ul>
+                    <li><a href="#">ホーム</a></li>
+                    <li><a href="#about">当院について</a></li>
+                    <li><a href="#service">診療案内</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#faq">よくある質問</a></li>
+                    <li><a href="#">プライバシーポリシー</a></li>
+                </ul>
+            </nav>
+
+            <p class="copyright">
+                <small>&copy; みんなのクリニック All rights reserved.</small>
+            </p>
+
+        </div>
+
+        <a href="#" class="page-top" aria-label="ページ上部へ戻る">
+            <span>▲</span>
+            <small>PAGE TOP</small>
+        </a>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
